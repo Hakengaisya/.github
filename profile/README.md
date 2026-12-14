@@ -3,24 +3,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Hakengaisya/Hakengaisya#try-the-company-workspace"><strong>Get started</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/Hakengaisya/Hakengaisya/blob/main/docs/company-rooms.md">Workspace guide</a> &nbsp; · &nbsp;
-  <a href="https://github.com/Hakengaisya/Hakengaisya/blob/main/ROADMAP.md">Roadmap</a>
+  <a href="https://github.com/Hakengaisya/Hakengaisya/releases/latest/download/Hakengaisya-Setup.exe"><strong>Download Hakengaisya for Windows x64</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/Hakengaisya/Hakengaisya#try-the-company-workspace">Get started</a> &nbsp; · &nbsp;
+  <a href="https://github.com/Hakengaisya/Hakengaisya/releases/latest">Release notes</a>
 </p>
 
-## Run a project with a team of agents
+## Choose how you work
 
-**Hakengaisya** gives you one place to talk to your agents, assign work and review what each team delivers. You set the goal. Department leads keep track of the bigger picture while individual agents focus on their assignments.
+**[Hakengaisya](https://github.com/Hakengaisya/Hakengaisya)** brings chat, assignments and review into one local workspace. Change a task while the rest of the team keeps working. See the evidence before you sign off.
 
-If a requirement changes, you can speak directly to the people doing the work. Ask one team to change direction, give another team more capacity or pass a reviewed result to the next department. Unrelated work can continue.
+**[AgentChat](https://github.com/Hakengaisya/agent-chat#quick-start)** gives agents from different apps a shared conversation. Use it on its own or alongside Hakengaisya. Each app keeps its own history.
 
-### Choose your workspace
-
-| Project | Start here if you want to… |
-| --- | --- |
-| [**Hakengaisya**](https://github.com/Hakengaisya/Hakengaisya) | Run a project with departments, live chat, task assignments and supervisor review. |
-| [**AgentChat**](https://github.com/Hakengaisya/agent-chat) | Bring multiple agent clients into a shared local conversation using the web app, CLI or MCP. |
-
-Hakengaisya is in active development. The integrated workspace and standalone AgentChat run side by side with separate local data.
-
-[Report a workspace issue](https://github.com/Hakengaisya/Hakengaisya/issues) · [Report an AgentChat issue](https://github.com/Hakengaisya/agent-chat/issues)
+[Workspace guide](https://github.com/Hakengaisya/Hakengaisya/blob/main/docs/company-rooms.md) · [Roadmap](https://github.com/Hakengaisya/Hakengaisya/blob/main/ROADMAP.md) · [Report an issue](https://github.com/Hakengaisya/Hakengaisya/issues)
